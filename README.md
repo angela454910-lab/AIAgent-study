@@ -45,7 +45,7 @@ AIAgent-study/
 
 - ⬜ 08 · Workflow 与 Agent 的边界（什么时候不该用 Agent）
 - ✅ [09 · Agent 的四种设计模式（Reflection / Tool use / Planning / Multi-agent）](03-编排/09-Agent的四种设计模式.md)
-- ⬜ 10 · 反思与自我修正（Reflection 展开、Self-Critique）
+- ✅ [10 · 反思与自我修正（few-shot / LLM 评审 / 外部反馈 + 反思本身的评估）](03-编排/10-反思与自我修正.md)
 - ⬜ 11 · 规划（Planning 展开、ReAct、plan-and-execute）
 - ⬜ 12 · 多 Agent 协作（handoff、supervisor、通信成本）
 - ⬜ 13 · 框架对比（LangGraph / LlamaIndex / OpenAI Agents SDK / CrewAI）
@@ -74,7 +74,7 @@ AIAgent-study/
 
 | 来源 | 已沉淀到 |
 | --- | --- |
-| 吴恩达《Agentic AI》课程 | [09](03-编排/09-Agent的四种设计模式.md)（四种设计模式）、[15](04-工程化/15-评测与错误分析.md)（评估体系）；任务适合度光谱补在 [01 §1.1](01-地基/01-Agent的本质.md) |
+| 吴恩达《Agentic AI》课程 | [09](03-编排/09-Agent的四种设计模式.md)（四种设计模式）、[10](03-编排/10-反思与自我修正.md)（反思三条路径 + 反思评估）、[15](04-工程化/15-评测与错误分析.md)（评估体系、rubric 二值打分）；任务适合度光谱补在 [01 §1.1](01-地基/01-Agent的本质.md) |
 
 ## 我的理解 / 待确认
 
