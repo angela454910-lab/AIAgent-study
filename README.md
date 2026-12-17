@@ -53,7 +53,7 @@ AIAgent-study/
 ## 四、工程化（从 demo 到能用）
 
 - ⬜ 14 · 可观测性与 tracing（一次请求到底发生了什么）
-- ✅ [15 · 评测与错误分析（代码评估 / LLM-as-judge / trace 归因 / 组件级评估 / 改进组件）](04-工程化/15-评测与错误分析.md)
+- ✅ [15 · 评测与错误分析（human / code / judge 三种手段 / trace 归因 / 组件级评估 / 改进组件）](04-工程化/15-评测与错误分析.md)
 - ✅ [16 · 成本与延迟优化（步骤级 benchmark / 并行 / 换模型 / cost breakdown）](04-工程化/16-成本与延迟优化.md)
 - ⬜ 17 · 安全（Prompt Injection、工具权限、沙箱）
 
