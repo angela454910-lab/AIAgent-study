@@ -32,8 +32,7 @@ AIAgent-study/
 
 - ✅ [01 · Agent 的本质：循环 + 工具 + 状态](01-地基/01-Agent的本质.md)
 - ⬜ 02 · Prompt 与上下文工程（system prompt、few-shot、上下文压缩）
-- ✅ [03 · 工具调用与代码执行（function calling 语法 / code execution / 沙盒 / MCP·Skill·Plugin）](01-地基/03-工具调用与代码执行.md)
-- ⬜ 04 · 结构化输出（JSON Schema、Pydantic、解析失败兜底）
+- ⬜ 03 · 结构化输出（JSON Schema、Pydantic、解析失败兜底）
 
 ## 二、数据与记忆
 
@@ -44,11 +43,12 @@ AIAgent-study/
 ## 三、编排
 
 - ⬜ 08 · Workflow 与 Agent 的边界（什么时候不该用 Agent）
-- ✅ [09 · Agent 的四种设计模式（Reflection / Tool use / Planning / Multi-agent）](03-编排/09-Agent的四种设计模式.md)
-- ✅ [10 · 反思与自我修正（few-shot / LLM 评审 / 外部反馈 + 反思本身的评估）](03-编排/10-反思与自我修正.md)
-- ⬜ 11 · 规划（Planning 展开、ReAct、plan-and-execute）
-- ⬜ 12 · 多 Agent 协作（handoff、supervisor、通信成本）
-- ⬜ 13 · 框架对比（LangGraph / LlamaIndex / OpenAI Agents SDK / CrewAI）
+- ✅ [09 · Agent 的四种设计模式（总纲：Reflection / Tool use / Planning / Multi-agent）](03-编排/09-Agent的四种设计模式.md)
+  - ✅ [10 · Tool use：工具使用与代码执行（function calling / code execution / 沙盒 / MCP·Skill·Plugin）](03-编排/10-工具使用与代码执行.md)
+  - ✅ [11 · Reflection：反思与自我修正（few-shot / LLM 评审 / 外部反馈 + 反思本身的评估）](03-编排/11-反思与自我修正.md)
+  - ⬜ 12 · Planning：规划（ReAct、plan-and-execute）
+  - ⬜ 13 · Multi-agent：多 Agent 协作（handoff、supervisor、通信成本）
+- ⬜ 14 · 框架对比（LangGraph / LlamaIndex / OpenAI Agents SDK / CrewAI）
 
 ## 四、工程化（从 demo 到能用）
 
@@ -65,16 +65,16 @@ AIAgent-study/
 
 ## 学习路线建议
 
-1. 先把 01–04 打通，能自己从零写一个带工具的循环，不依赖框架。
+1. 先把 01–03 打通，能自己从零写一个带工具的循环，不依赖框架。
 2. 再用 05–07 解决"模型不知道我的数据"。
-3. 然后看 08–13 决定要不要上编排框架 —— **先能不用框架写出来，再决定用哪个框架**。
+3. 然后看 08–14 决定要不要上编排框架 —— **先能不用框架写出来，再决定用哪个框架**。
 4. 工程化那几篇不是选修，是真的上线才暴露的问题；其中 15（评测）要早点建，因为它是所有优化的度量尺。
 
 ## 来源索引
 
 | 来源 | 已沉淀到 |
 | --- | --- |
-| 吴恩达《Agentic AI》课程 | [09](03-编排/09-Agent的四种设计模式.md)（四种设计模式）、[10](03-编排/10-反思与自我修正.md)（反思三条路径 + 反思评估）、[15](04-工程化/15-评测与错误分析.md)（评估体系、rubric 二值打分、trace 归因与组件级评估）、[16](04-工程化/16-成本与延迟优化.md)（延迟与成本 benchmark）、[03](01-地基/03-工具调用与代码执行.md)（工具调用语法与代码执行）；任务适合度光谱补在 [01 §1.1](01-地基/01-Agent的本质.md) |
+| 吴恩达《Agentic AI》课程 | [09](03-编排/09-Agent的四种设计模式.md)（四种设计模式总纲）、[10](03-编排/10-工具使用与代码执行.md)（Tool use：工具调用与代码执行）、[11](03-编排/11-反思与自我修正.md)（Reflection：反思三条路径 + 反思评估）、[15](04-工程化/15-评测与错误分析.md)（评估体系、rubric 二值打分、trace 归因与组件级评估）、[16](04-工程化/16-成本与延迟优化.md)（延迟与成本 benchmark）；任务适合度光谱补在 [01 §1.1](01-地基/01-Agent的本质.md) |
 
 ## 我的理解 / 待确认
 
