@@ -59,7 +59,7 @@ def run_linear(task: str, chain: list) -> str:
     return artifact
 ```
 
-典型的"流水线"问题：如果 researcher 一上来方向就错了，后面所有 agent 都在错误基础上继续做（对应 12 篇说的"忠实执行错误计划"）。
+典型的"流水线"问题：如果 researcher 一上来方向就错了，后面所有 agent 都在错误基础上继续做（对应 [12 篇](12-规划.md) 说的"忠实执行错误计划"）。
 
 ---
 
@@ -125,23 +125,45 @@ Step 2 output + Step 3 text ──────────────→ writer
 | **③ 更深层级**（deeper hierarchy） | manager → researcher / graphic designer / writer；researcher → web researcher、fact checker；writer → style writer、citation checker | 每个子专家只面向上级；层级越深、链路越长 | 更复杂 |
 | **④ all-to-all**（网状） | manager、researcher、graphic designer、writer 两两互相能通信 | 信息最自由、最灵活，但**没人负责终止**，也最难预测 | 最难控 |
 
+**① 线性链**：单向、无分支、无回头路
+
+```mermaid
+flowchart LR
+    A[researcher] --> B[graphic designer] --> C[writer]
 ```
-① 线性：           A ──► B ──► C ──► writer
 
-② 单层 hub：            manager
-                      ↕    ↕    ↕
-              researcher  designer  writer
+**② manager 单层层级（hub）**：双向通信，只走 manager
 
-③ 更深层级：          manager
-                    ↕    ↕    ↕
-              researcher  ...   writer
-                ↕  ↕              ↕  ↕
-          web_researcher fact_checker  style_writer  citation_checker
+```mermaid
+flowchart TD
+    M[manager] <--> R[researcher]
+    M <--> G[graphic designer]
+    M <--> W[writer]
+```
 
-④ all-to-all：       manager ◄──► researcher
-                       ▲   ╳        ▲
-                       ▼   ╳        ▼
-                  graphic ◄──► writer       （四个节点两两相连）
+**③ 更深层级**：子专家只面向上级，链路变长
+
+```mermaid
+flowchart TD
+    M[manager] --> R[researcher]
+    M --> G[graphic designer]
+    M --> W[writer]
+    R --> WR[web researcher]
+    R --> FC[fact checker]
+    W --> SW[style writer]
+    W --> CC[citation checker]
+```
+
+**④ all-to-all（网状）**：四个节点两两相连，谁都可能发起
+
+```mermaid
+flowchart TD
+    M[manager] <--> R[researcher]
+    M <--> G[graphic designer]
+    M <--> W[writer]
+    R <--> G
+    R <--> W
+    G <--> W
 ```
 
 ### 4.2 为什么越往后越难控制
@@ -199,7 +221,7 @@ def run_team(request: str, llm, agents: dict, max_steps: int = 6) -> str:
 | 症状 | 根因 | 对策 |
 | --- | --- | --- |
 | 第一步错了，后面全错 | 线性链 / 计划没有回退 | 每步产出做校验（code checks）；manager 把 review 当正式步骤；失败就重派/重规划 |
-| 子 agent 的回答越来越长、越走越偏 | 交接时传了全部历史/上下文 | 只传本步任务 + 上一步交付物（必要时摘要，见 02 篇） |
+| 子 agent 的回答越来越长、越走越偏 | 交接时传了全部历史/上下文 | 只传本步任务 + 上一步交付物（必要时摘要，见 [02 篇](../01-地基/02-Prompt与上下文工程.md)） |
 | 派给了不存在的 agent / 职责重叠 | 计划是自由文本，没人校验 | agent 清单校验；每个 agent 一句话职责 + 明确输入输出 |
 | 两个 agent 互相踢皮球 / 停不下来 | 没有轮数上限、没有终止条件 | 给消息数/轮数设上限（01 篇的终止条件）；指定唯一仲裁者 |
 | all-to-all 模式下无法预测、无法排错 | 通信边太多、消息顺序不唯一 | 退回 hub 模式；或给通信加白名单 |

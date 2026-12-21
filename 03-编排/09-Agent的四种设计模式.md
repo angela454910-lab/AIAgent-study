@@ -89,7 +89,7 @@ def check_python(code: str) -> tuple[bool, str]:
 真实的 `check` 更好用：
 - **跑单测**：`pytest` 失败信息直接当 feedback，最强
 - **schema 校验**：Pydantic / jsonschema 报错精确到字段路径
-- **关键词/正则**：检查禁用词、必含字段（和 15 篇的代码评估同源）
+- **关键词/正则**：检查禁用词、必含字段（和 [15 篇的代码评估](../04-工程化/15-评测与错误分析.md) 同源）
 
 ### 风险
 
@@ -221,14 +221,15 @@ def multi_agent(task):
 
 四种模式不是替代关系，实际系统里往往叠两三层：
 
-```
-Workflow 外层（固定流程）
- └─ Planning：先把任务拆成步骤
-     └─ 每个步骤：
-         ├─ Tool use：调用检索/计算工具
-         └─ Reflection：产出后跑检查，不通过就带原因重写
-             └─ 若某步失败 → 回到 Planning 重规划
-（Multi-agent 只在"需要独立评审"或"上下文差异极大"时插入）
+```mermaid
+flowchart TD
+    W["Workflow 外层（固定流程）"] --> P["Planning：先把任务拆成步骤"]
+    P --> S["每个步骤"]
+    S --> T["Tool use：调用检索 / 计算工具"]
+    S --> R["Reflection：产出后跑检查"]
+    R -- "不通过，带原因重写" --> S
+    S -- "某步失败" --> P
+    M["Multi-agent（仅在需要独立评审 / 上下文差异极大时插入）"] -.-> S
 ```
 
 ## 自检题
