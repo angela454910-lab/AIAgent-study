@@ -26,7 +26,7 @@
 | Tool use | [10 · 工具使用与代码执行](10-工具使用与代码执行.md) |
 | Reflection | [11 · 反思与自我修正](11-反思与自我修正.md) |
 | Planning | [12 · 规划（Planning & Execution：JSON 计划 / 代码执行）](12-规划.md) |
-| Multi-agent | 13 · 多 Agent 协作（待写） |
+| Multi-agent | [13 · Multi-agent 协作（线性流水线 / manager 编排 / 四种通信拓扑）](13-多Agent协作.md) |
 
 ---
 
@@ -166,6 +166,8 @@ if is_simple(task):        # 步骤 < 3 或单轮能答
 
 ## 5. Multi-agent：单职责的代价与收益
 
+> 课程的完整示例（营销团队线性流水线、manager 编排）与四种通信拓扑（线性链 / 单层 hub / 更深层级 / all-to-all）见 [13 篇](13-多Agent协作.md)。本节只讲什么情况值得拆。
+
 ### 什么情况才值得
 
 | 值得 | 不值得 |
@@ -240,4 +242,4 @@ Workflow 外层（固定流程）
 ## 我的理解 / 待确认
 
 - 关于"反思"：我原来理解成"让它多想一想"，现在理解成"给它客观错误证据"。这两种在效果上差很多。→ 展开见 [11 篇](11-反思与自我修正.md)
-- 待确认：Planning 和 Multi-agent 都说"更难控制"，具体失控的表现是什么？→ Planning 的展开见 [12 篇](12-规划.md)；Multi-agent 待 13 篇补。
+- 待确认：Planning 和 Multi-agent 都说"更难控制"，具体失控的表现是什么？→ Planning 见 [12 篇](12-规划.md)，Multi-agent 见 [13 篇](13-多Agent协作.md)（通信拓扑越复杂越难预测）；all-to-all 的终止条件、冲突仲裁机制仍待补。

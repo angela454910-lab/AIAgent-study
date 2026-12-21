@@ -47,7 +47,7 @@ AIAgent-study/
   - ✅ [10 · Tool use：工具使用与代码执行（function calling / code execution / 沙盒 / MCP·Skill·Plugin）](03-编排/10-工具使用与代码执行.md)
   - ✅ [11 · Reflection：反思与自我修正（few-shot / LLM 评审 / 外部反馈 + 反思本身的评估）](03-编排/11-反思与自我修正.md)
   - ✅ [12 · Planning & Execution：规划与执行（JSON 计划 / 代码执行 + 沙盒）](03-编排/12-规划.md)
-  - ⬜ 13 · Multi-agent：多 Agent 协作（handoff、supervisor、通信成本）
+  - ✅ [13 · Multi-agent 协作（线性流水线 / manager 编排 / 四种通信拓扑）](03-编排/13-多Agent协作.md)
 - ⬜ 14 · 框架对比（LangGraph / LlamaIndex / OpenAI Agents SDK / CrewAI）
 
 ## 四、工程化（从 demo 到能用）
@@ -73,7 +73,7 @@ AIAgent-study/
 
 | 来源 | 已沉淀到 |
 | --- | --- |
-| 吴恩达《Agentic AI》课程 | [09](03-编排/09-Agent的四种设计模式.md)（四种设计模式总纲）、[10](03-编排/10-工具使用与代码执行.md)（Tool use：工具调用与代码执行）、[11](03-编排/11-反思与自我修正.md)（Reflection：反思三条路径 + 反思评估）、[12](03-编排/12-规划.md)（Planning & Execution：JSON 计划 / 代码执行）、[15](04-工程化/15-评测与错误分析.md)（评估体系、rubric 二值打分、trace 归因与组件级评估）、[16](04-工程化/16-成本与延迟优化.md)（延迟与成本 benchmark）；任务适合度光谱补在 [01 §1.1](01-地基/01-Agent的本质.md) |
+| 吴恩达《Agentic AI》课程 | [09](03-编排/09-Agent的四种设计模式.md)（四种设计模式总纲）、[10](03-编排/10-工具使用与代码执行.md)（Tool use：工具调用与代码执行）、[11](03-编排/11-反思与自我修正.md)（Reflection：反思三条路径 + 反思评估）、[12](03-编排/12-规划.md)（Planning & Execution：JSON 计划 / 代码执行）、[13](03-编排/13-多Agent协作.md)（Multi-agent：线性流水线 / manager 编排 / 通信拓扑）、[15](04-工程化/15-评测与错误分析.md)（评估体系、rubric 二值打分、trace 归因与组件级评估）、[16](04-工程化/16-成本与延迟优化.md)（延迟与成本 benchmark）；任务适合度光谱补在 [01 §1.1](01-地基/01-Agent的本质.md) |
 | 上下文工程学习笔记 | [02](01-地基/02-Prompt与上下文工程.md)（三条原则：关键信息不遗漏且可找回 / 精简 / 命中缓存） |
 | chengyongru《ok，这是我关于上下文压缩所知道的一切》（X，2026-12-16） | [02 §4](01-地基/02-Prompt与上下文工程.md)（四种压缩做法、何时压缩、摘要质量三条兜底；另含与 Pi AgentSession 的对照） |
 | TRAE 本地记忆机制实操（本机 `~/.trae-cn/memory/` 观察） | [06](02-数据与记忆/06-记忆与状态.md)（四层文件、session_memory 六字段与真实记录、记什么/不记什么、检索用法） |
