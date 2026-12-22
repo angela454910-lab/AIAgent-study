@@ -52,3 +52,9 @@
 
 - 原来把"上下文压缩""命中缓存"都归在 prompt 工程里，现在分清了：那些是 context（管"看到什么"），prompt 只管"怎么说"。两者常常一起调，但出问题时要能先判断是哪一个的问题。
 - 待确认：prompt 工程里"结构化输出"（03 篇）还没写，few-shot 的完整内容在 11 篇反思里——等系统学 prompt 时再决定是否把 few-shot 迁回本篇。
+
+---
+
+## 延伸阅读（可参考 wiki 文档）
+
+- [Agent Harness（智能体工作空间）](../wiki-for-agent-learning/concepts/agent-harness.md)

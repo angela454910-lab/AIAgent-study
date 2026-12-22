@@ -246,3 +246,11 @@ def run_team(request: str, llm, agents: dict, max_steps: int = 6) -> str:
 - 多智能体和 Planning 是**同一个东西的两个层次**：逻辑都是"先拆解、再按步骤执行"，区别只是执行者从"工具"升级成"带自己提示词和循环的 agent"。
 - 「更难控制」在这里有了具体所指：**通信边越多（线性 → hub → 更深层级 → all-to-all），谁在什么时候说什么就越不确定**，终止条件和排错路径都要自己设计。
 - 待确认：课程只讲到通信拓扑，all-to-all 模式下如何设定终止条件和轮数上限、以及多个 agent 结果冲突时的仲裁机制，需要后续查资料补充。
+
+---
+
+## 延伸阅读（可参考 wiki 文档）
+
+- [Agent Graph（多循环编排）](../wiki-for-agent-learning/concepts/agent-graph.md)
+- [Durable Harness（持久化执行 Harness）](../wiki-for-agent-learning/concepts/durable-harness.md)
+- [Pi（Agent 系统）](../wiki-for-agent-learning/entities/pi.md)

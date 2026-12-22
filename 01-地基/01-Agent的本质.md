@@ -193,3 +193,11 @@ except KeyError as e:
 ## 我的理解 / 待确认
 
 （自己填：哪一条和你原来的理解不一样？哪一条你还没完全信服？）
+
+---
+
+## 延伸阅读（可参考 wiki 文档）
+
+- [Agent Loop（证据驱动的循环）](../wiki-for-agent-learning/concepts/agent-loop.md)
+- [Agent Harness（智能体工作空间）](../wiki-for-agent-learning/concepts/agent-harness.md)
+- [Mori：Harness, Loop and Graph](../wiki-for-agent-learning/sources/mori-harness-loop-graph.md)

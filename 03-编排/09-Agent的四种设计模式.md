@@ -244,3 +244,11 @@ flowchart TD
 
 - 关于"反思"：我原来理解成"让它多想一想"，现在理解成"给它客观错误证据"。这两种在效果上差很多。→ 展开见 [11 篇](11-反思与自我修正.md)
 - 待确认：Planning 和 Multi-agent 都说"更难控制"，具体失控的表现是什么？→ Planning 见 [12 篇](12-规划.md)，Multi-agent 见 [13 篇](13-多Agent协作.md)（通信拓扑越复杂越难预测）；all-to-all 的终止条件、冲突仲裁机制仍待补。
+
+---
+
+## 延伸阅读（可参考 wiki 文档）
+
+- [Agent Loop（证据驱动的循环）](../wiki-for-agent-learning/concepts/agent-loop.md)
+- [Agent Graph（多循环编排）](../wiki-for-agent-learning/concepts/agent-graph.md)
+- [Harness / Loop / Graph 与 Pi 模块的对应](../wiki-for-agent-learning/comparisons/harness-loop-graph-vs-pi.md)

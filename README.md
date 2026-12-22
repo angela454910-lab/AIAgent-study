@@ -13,7 +13,8 @@ AIAgent-study/
 ├── 02-数据与记忆/    上下文工程、RAG、记忆管理、向量检索
 ├── 03-编排/          Workflow 边界、四种设计模式（工具/反思/规划/多Agent）、框架对比
 ├── 04-工程化/        评测（含 tracing）、成本延迟、安全
-└── 05-实战/          项目记录与踩坑日志
+├── 05-实战/          项目记录与踩坑日志
+└── wiki-for-agent-learning/  独立 wiki 知识库（原文 + 摘要 + 概念/对比页）
 ```
 
 ## 使用约定
@@ -78,6 +79,17 @@ AIAgent-study/
 | 上下文工程学习笔记 | [04](02-数据与记忆/04-上下文工程.md)（三条原则：关键信息不遗漏且可找回 / 精简 / 命中缓存） |
 | chengyongru《ok，这是我关于上下文压缩所知道的一切》（X，2026-12-16） | [04 §4](02-数据与记忆/04-上下文工程.md)（四种压缩做法、何时压缩、摘要质量三条兜底；另含与 Pi AgentSession 的对照） |
 | TRAE 本地记忆机制实操（本机 `~/.trae-cn/memory/` 观察） | [06](02-数据与记忆/06-记忆与状态.md)（四层文件、session_memory 六字段与真实记录、记什么/不记什么、检索用法） |
+| 4 篇 X 长文拆解（Mori 三层框架 / Pi 架构 / 上下文压缩 / MCP 工具设计） | [wiki-for-agent-learning/](wiki-for-agent-learning/README.md)（原文、摘要、概念与对比页） |
+
+## Wiki 知识库
+
+独立的来源驱动知识库见 [wiki-for-agent-learning/README.md](wiki-for-agent-learning/README.md)（保持独立目录，与课程章节互相链接）：
+
+- 4 篇 X 长文原文与配图：[原文目录](wiki-for-agent-learning/README.md#原文目录)
+- 综合脉络：[总览](wiki-for-agent-learning/overview.md)
+- 主题索引：[概念](wiki-for-agent-learning/README.md#concepts)、[对比](wiki-for-agent-learning/README.md#comparisons)
+
+各课程章节末尾的「延伸阅读（可参考 wiki 文档）」列出了对应主题的 wiki 页面。
 
 ## 我的理解 / 待确认
 
